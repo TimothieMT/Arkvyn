@@ -27,13 +27,19 @@ const DevopsInfrastruktur = lazy(() => import('./components/services/DevopsInfra
 const ApiIntegration = lazy(() => import('./components/services/ApiIntegration'))
 const ItBeratung = lazy(() => import('./components/services/ItBeratung'))
 
-const homeTitle = 'Webentwicklung & Webdesign | Arkvyn Tim Tolk, Lübeck'
+const homeTitle = 'Webentwicklung & Webdesign in Lübeck | Arkvyn, Tim Tolk'
 const homeDescription = 'Individuelle Websites, Webanwendungen, KI-Integration und IT-Beratung von Tim Tolk in Lübeck. Deutschlandweit remote. Kostenloses Erstgespräch.'
+
+// Feste @id-Werte verknüpfen Unternehmen, Person und Website zu einem Graphen.
+// ServicePage.tsx verweist mit derselben @id auf das Unternehmen.
+const ORG_ID = 'https://arkvyn.de/#organization'
+const PERSON_ID = 'https://arkvyn.de/#person'
 
 const homeSchemas: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
-    '@type': ['ProfessionalService', 'LocalBusiness'],
+    '@type': 'ProfessionalService',
+    '@id': ORG_ID,
     name: 'Arkvyn',
     description: 'Individuelle Webentwicklung, KI-Integration, DevOps und IT-Beratung aus Lübeck. Deutschlandweit remote.',
     url: 'https://arkvyn.de',
@@ -42,25 +48,24 @@ const homeSchemas: Record<string, unknown>[] = [
     telephone: '+4915567829726',
     email: 'arkvyn.solutions@proton.me',
     sameAs: ['https://www.linkedin.com/in/tim-tolk-2091a7258'],
-    founder: {
-      '@type': 'Person',
-      name: 'Tim Tolk',
-      jobTitle: 'Full-Stack-Softwareentwickler',
-      url: 'https://arkvyn.de',
-    },
+    founder: { '@id': PERSON_ID },
+    // Gleiche Angaben wie im Impressum
     address: {
       '@type': 'PostalAddress',
+      streetAddress: 'Krummer Weg 30',
+      postalCode: '23569',
       addressLocality: 'Lübeck',
       addressRegion: 'Schleswig-Holstein',
       addressCountry: 'DE',
     },
+    geo: { '@type': 'GeoCoordinates', latitude: 53.8655, longitude: 10.6866 },
     areaServed: [{ '@type': 'Country', name: 'Deutschland' }, 'Lübeck', 'Hamburg', 'Kiel', 'Schleswig-Holstein'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Softwareentwicklung & IT-Dienstleistungen',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Landingpage-Erstellung' }, priceSpecification: { '@type': 'PriceSpecification', price: '1200', priceCurrency: 'EUR' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Business-Website-Entwicklung' }, priceSpecification: { '@type': 'PriceSpecification', price: '2800', priceCurrency: 'EUR' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Landingpage-Erstellung' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 1200, priceCurrency: 'EUR' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Business-Website-Entwicklung' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 2800, priceCurrency: 'EUR' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Full-Stack-Entwicklung' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'KI- & LLM-Integration' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'DevOps & Infrastruktur' } },
@@ -71,11 +76,13 @@ const homeSchemas: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': 'https://arkvyn.de/#website',
     name: 'Arkvyn',
     url: 'https://arkvyn.de',
     description: homeDescription,
     inLanguage: 'de-DE',
-    author: { '@type': 'Person', name: 'Tim Tolk' },
+    publisher: { '@id': ORG_ID },
+    author: { '@id': PERSON_ID },
   },
   {
     '@context': 'https://schema.org',
@@ -89,9 +96,10 @@ const homeSchemas: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': PERSON_ID,
     name: 'Tim Tolk',
     jobTitle: 'Full-Stack-Softwareentwickler',
-    worksFor: { '@type': 'Organization', name: 'Arkvyn', url: 'https://arkvyn.de' },
+    worksFor: { '@id': ORG_ID },
     url: 'https://arkvyn.de',
     sameAs: ['https://www.linkedin.com/in/tim-tolk-2091a7258'],
     knowsAbout: ['React', 'TypeScript', 'Node.js', 'Full-Stack-Entwicklung', 'KI-Integration', 'Softwarearchitektur', 'DevOps'],

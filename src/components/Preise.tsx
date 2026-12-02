@@ -5,7 +5,7 @@ const packages = [
     name: 'Landingpage',
     price: 'ab 1.200 €',
     unit: 'Festpreis',
-    desc: 'Eine professionelle einseitige Webpräsenz ideal für Selbstständige, Start-ups und Produktlaunches.',
+    desc: 'Eine professionelle einseitige Webpräsenz, ideal für Selbstständige, Start-ups und Produktlaunches.',
     features: ['Eine responsive Seite', 'Kontaktformular', 'Mobile-optimiert', 'SEO-Grundlagen', '2 Revisionsrunden'],
   },
   {
@@ -38,7 +38,7 @@ export default function Preise() {
           <p className="eyebrow" data-reveal="fade">Preise &amp; Pakete</p>
           <h2 id="preise-heading" data-reveal="blur">Website erstellen lassen zum Festpreis</h2>
           <p className="split__lead" data-reveal="fade">
-            Klare Pakete für Websites transparent kalkuliert und ohne versteckte Kosten.
+            Klare Pakete für Websites, transparent kalkuliert und ohne versteckte Kosten.
           </p>
         </header>
 

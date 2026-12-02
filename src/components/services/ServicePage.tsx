@@ -37,7 +37,8 @@ export default function ServicePage({
     description: serviceDescription,
     url: canonical,
     areaServed: [{ '@type': 'Country', name: 'Deutschland' }, 'Lübeck', 'Hamburg', 'Kiel', 'Schleswig-Holstein'],
-    provider: { '@type': 'ProfessionalService', name: 'Arkvyn', url: 'https://arkvyn.de' },
+    // Gleiche @id wie das Unternehmens-Schema der Startseite (App.tsx)
+    provider: { '@type': 'ProfessionalService', '@id': 'https://arkvyn.de/#organization', name: 'Arkvyn', url: 'https://arkvyn.de' },
   }
   const breadcrumbLd = {
     '@context': 'https://schema.org',

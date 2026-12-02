@@ -35,13 +35,13 @@ export default function UeberMich() {
             <p>
               Mit <strong>Arkvyn</strong> verfolge ich ein klares Ziel:
               komplexe technische Herausforderungen in einfache, elegante Lösungen
-              zu verwandeln von der Architektur über APIs bis zur Benutzeroberfläche.
+              zu verwandeln, von der Architektur über APIs bis zur Benutzeroberfläche.
             </p>
             <p>
               Mein Stack reicht von React &amp; TypeScript im Frontend über Node.js,
               Java, Go und Python im Backend bis zu PostgreSQL, MongoDB und
               Cloud-Infrastruktur mit Docker &amp; Hetzner. Ich unterstütze Start-ups und Unternehmen
-              bei Entwicklung, Automatisierung und IT-Beratung remote in ganz Deutschland sowie
+              bei Entwicklung, Automatisierung und IT-Beratung, remote in ganz Deutschland sowie
               auf Wunsch vor Ort in Lübeck, Hamburg und Kiel.
             </p>
           </div>

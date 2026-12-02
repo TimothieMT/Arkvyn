@@ -7,14 +7,14 @@ const services: { num: string; title: string; desc: string; to: string; tone: To
   {
     num: '01',
     title: 'Webdesign & Webentwicklung',
-    desc: 'Ich entwickle Websites, die zu Ihrem Angebot passen von der klaren Landingpage bis zur umfangreichen Webanwendung.',
+    desc: 'Ich entwickle Websites, die zu Ihrem Angebot passen: von der klaren Landingpage bis zur umfangreichen Webanwendung.',
     to: '/webdesign',
     tone: 'card',
   },
   {
     num: '02',
     title: 'Full-Stack-Entwicklung',
-    desc: 'Webanwendungen mit React, TypeScript und Node.js vom Frontend bis zur API und zum Backend.',
+    desc: 'Webanwendungen mit React, TypeScript und Node.js, vom Frontend bis zur API und zum Backend.',
     to: '/full-stack-entwicklung',
     tone: 'primary',
   },
@@ -35,7 +35,7 @@ const services: { num: string; title: string; desc: string; to: string; tone: To
   {
     num: '05',
     title: 'API-Integration',
-    desc: 'Ich verbinde Ihre Systeme zum Beispiel Shopify, Weclapp, Billbee, Keycloak, Mailjet oder Google.',
+    desc: 'Ich verbinde Ihre Systeme, zum Beispiel Shopify, Weclapp, Billbee, Keycloak, Mailjet oder Google.',
     to: '/api-integration',
     tone: 'secondary',
   },

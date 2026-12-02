@@ -20,6 +20,9 @@ const serviceLinks = [
   { to: '/homepage-erstellen-lassen', label: 'Homepage erstellen lassen' },
   { to: '/ki-integration', label: 'KI-Integration & LLM' },
   { to: '/full-stack-entwicklung', label: 'Full-Stack-Entwicklung' },
+  { to: '/backend-entwicklung', label: 'Backend & Datenarchitektur' },
+  { to: '/api-integration', label: 'API-Integration' },
+  { to: '/devops-infrastruktur', label: 'DevOps & Infrastruktur' },
   { to: '/it-beratung', label: 'IT-Beratung' },
 ]
 

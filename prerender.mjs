@@ -9,6 +9,7 @@ import { createServer } from 'node:http'
 import { createReadStream, existsSync, statSync, writeFileSync, mkdirSync, readFileSync } from 'node:fs'
 import { resolve, extname, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { execFileSync } from 'node:child_process'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const DIST = resolve(__dirname, 'dist')
@@ -41,6 +42,45 @@ const routes = [
   '/datenschutz',
   '/__not-found__',
 ]
+
+// Indexierbare Routen für die Sitemap und die Quelldateien, aus deren letztem
+// Commit das lastmod-Datum stammt. Impressum/Datenschutz sind noindex.
+const SITE = 'https://arkvyn.de'
+const SERVICE = 'src/components/services'
+const sitemapRoutes = {
+  '/': ['src/App.tsx', 'src/faqData.ts', 'src/components/Home.tsx', 'src/components/Angebot.tsx',
+    'src/components/Preise.tsx', 'src/components/UeberMich.tsx', 'src/components/Referenzen.tsx',
+    'src/components/Faq.tsx', 'src/components/Kontakt.tsx'],
+  '/webdesign': [`${SERVICE}/Webdesign.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/homepage-erstellen-lassen': [`${SERVICE}/HomepageErstellen.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/ki-integration': [`${SERVICE}/KiIntegration.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/full-stack-entwicklung': [`${SERVICE}/FullStackEntwicklung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/backend-entwicklung': [`${SERVICE}/BackendEntwicklung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/devops-infrastruktur': [`${SERVICE}/DevopsInfrastruktur.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/api-integration': [`${SERVICE}/ApiIntegration.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/it-beratung': [`${SERVICE}/ItBeratung.tsx`, `${SERVICE}/ServicePage.tsx`],
+}
+
+function lastModified(files) {
+  try {
+    const date = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...files], {
+      cwd: __dirname,
+      encoding: 'utf-8',
+    }).trim()
+    if (date) return date
+  } catch {
+    // Kein Git verfügbar: auf das Build-Datum zurückfallen
+  }
+  return new Date().toISOString().slice(0, 10)
+}
+
+function writeSitemap() {
+  const urls = Object.entries(sitemapRoutes).map(([route, files]) =>
+    `  <url>\n    <loc>${SITE}${route}</loc>\n    <lastmod>${lastModified(files)}</lastmod>\n  </url>`)
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`
+  writeFileSync(resolve(DIST, 'sitemap.xml'), xml, 'utf-8')
+  console.log(`  ✓ /sitemap.xml (${urls.length} URLs)`)
+}
 
 function startServer(shellHtml) {
   return new Promise((res, reject) => {
@@ -136,6 +176,7 @@ async function main() {
     server.close()
   }
 
+  writeSitemap()
   console.log('Prerendering complete.\n')
 }
 

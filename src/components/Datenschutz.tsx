@@ -9,8 +9,8 @@ export default function Datenschutz() {
   return (
     <>
     <Seo
-      title="Datenschutzerklärung Arkvyn | Tim Tolk"
-      description="Datenschutzerklärung von Arkvyn Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO."
+      title="Datenschutzerklärung | Arkvyn"
+      description="Datenschutzerklärung von Arkvyn: Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO."
       canonical="https://arkvyn.de/datenschutz"
       robots="noindex, follow"
       social={false}

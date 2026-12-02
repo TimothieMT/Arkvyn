@@ -9,7 +9,7 @@ export default function Impressum() {
   return (
     <>
     <Seo
-      title="Impressum Arkvyn | Tim Tolk, Lübeck"
+      title="Impressum | Arkvyn, Tim Tolk"
       description="Impressum von Arkvyn. Angaben gemäß § 5 DDG. Inhaber: Tim Tolk, Softwareentwickler aus Lübeck."
       canonical="https://arkvyn.de/impressum"
       robots="noindex, follow"

@@ -6,7 +6,7 @@ const referenzen = [
     branche: 'IT-Beratung · Hamburg',
     zeitraum: 'seit 2026',
     title: 'KI-Produkt von der Architektur bis zum MVP',
-    desc: 'Konzeption der Softwarearchitektur und Entwicklung eines LLM-basierten KI-Produkts als Senior Developer für ein Hamburger IT-Beratungsunternehmen von der Systemarchitektur über die Kernfunktionalitäten bis zu Code-Reviews und Qualitätssicherung.',
+    desc: 'Konzeption der Softwarearchitektur und Entwicklung eines LLM-basierten KI-Produkts als Senior Developer für ein Hamburger IT-Beratungsunternehmen, von der Systemarchitektur über die Kernfunktionalitäten bis zu Code-Reviews und Qualitätssicherung.',
     stack: ['AI/LLM', 'Softwarearchitektur', 'Full-Stack'],
   },
   {

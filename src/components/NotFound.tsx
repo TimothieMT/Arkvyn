@@ -4,7 +4,7 @@ import Seo from './Seo'
 export default function NotFound() {
   return (
     <>
-      <Seo title="Seite nicht gefunden Arkvyn" robots="noindex, nofollow" social={false} />
+      <Seo title="Seite nicht gefunden | Arkvyn" robots="noindex, nofollow" social={false} />
       <main id="main" className="page-main not-found surface--light" data-surface="light">
         <div className="container">
           <p className="eyebrow">Fehler 404</p>
