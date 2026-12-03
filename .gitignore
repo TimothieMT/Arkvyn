@@ -93,3 +93,10 @@ coverage/
 *.key
 *.cert
 *.p12
+
+# ════════════════════════════════
+# Deploy (Server): Releases + Symlink, siehe deploy.sh
+# ════════════════════════════════
+/releases/
+/live
+/live.tmp

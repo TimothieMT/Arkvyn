@@ -168,6 +168,8 @@ app.post('/api/contact', contactRateLimit, async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3001;
-app.listen(PORT, () => {
-  console.log(`Backend läuft auf Port ${PORT}`);
+// Nur lokal lauschen: Von außen ist das Backend ausschließlich über nginx erreichbar.
+const HOST = process.env.HOST || '127.0.0.1';
+app.listen(PORT, HOST, () => {
+  console.log(`Backend läuft auf ${HOST}:${PORT}`);
 });
