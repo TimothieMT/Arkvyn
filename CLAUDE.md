@@ -40,7 +40,7 @@ pm2 logs arkvyn-backend
 
 **Request routing:**
 - In dev: Vite proxies `/api/*` → `http://localhost:3001`
-- In prod: Nginx serves `dist/` for all non-API traffic; proxies `/api/*` → `http://127.0.0.1:3001`; all unmatched routes serve `index.html` for SPA routing
+- In prod: Nginx serves `live/` (symlink to `releases/<timestamp>`, a copy of `dist/` switched atomically by `deploy.sh`) for all non-API traffic; proxies `/api/*` → `http://127.0.0.1:3001`; all unmatched routes serve `index.html` for SPA routing
 
 **Environment variables** (backend only, in `backend/.env`):
 ```
