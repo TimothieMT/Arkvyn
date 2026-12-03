@@ -3,14 +3,14 @@ import ServicePage from './ServicePage'
 export default function ItBeratung() {
   return (
     <ServicePage
-      metaTitle="IT-Beratung & Digitalisierung für Unternehmen | Arkvyn"
-      metaDescription="IT-Beratung vom Entwickler: Technologieauswahl, Architektur, Digitalisierung und Make-or-Buy-Analysen. Konkrete Empfehlungen statt Buzzwords, deutschlandweit."
+      metaTitle="IT-Beratung Lübeck: Digitalisierung für Unternehmen | Arkvyn"
+      metaDescription="IT-Beratung vom Entwickler: Technologieauswahl, Architektur, Digitalisierung und Make-or-Buy-Analysen. Konkrete Empfehlungen statt Buzzwords, aus Lübeck und deutschlandweit."
       canonical="https://arkvyn.de/it-beratung"
       eyebrow="IT-Beratung"
       h1={<>IT-Beratung von jemandem, der <span className="text-soft">selbst baut</span></>}
-      intro="Viele IT-Berater empfehlen Lösungen, die sie selbst nie umgesetzt haben. Ich berate aus der Praxis: Als Entwickler mit über sechs Jahren Erfahrung in Agentur, Produktentwicklung und KI-Projekten weiß ich, was Empfehlungen in der Realität bedeuten: technisch, zeitlich und finanziell."
+      intro="Viele IT-Berater empfehlen Lösungen, die sie selbst nie umgesetzt haben. Ich berate aus der Praxis: Als Entwickler aus Lübeck mit über sechs Jahren Erfahrung in Agentur, Produktentwicklung und KI-Projekten weiß ich, was Empfehlungen in der Realität bedeuten: technisch, zeitlich und finanziell."
       serviceName="IT-Beratung & Digitalisierungsstrategie"
-      serviceDescription="IT-Beratung für Unternehmen: Technologieauswahl, Softwarearchitektur, Digitalisierungsstrategie und Make-or-Buy-Analyse: praxisnah, von einem Entwickler, der selbst umsetzt. Deutschlandweit."
+      serviceDescription="IT-Beratung für Unternehmen: Technologieauswahl, Softwarearchitektur, Digitalisierungsstrategie und Make-or-Buy-Analyse: praxisnah, von einem Entwickler, der selbst umsetzt. Aus Lübeck, deutschlandweit."
       relatedLinks={[
         { to: '/full-stack-entwicklung', label: 'Full-Stack-Entwicklung' },
         { to: '/ki-integration', label: 'KI-Integration & Automatisierung' },

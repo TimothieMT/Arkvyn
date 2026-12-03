@@ -1,6 +1,8 @@
 import { useEffect, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import Seo from '../Seo'
+import FaqList from '../ui/FaqList'
+import { faqSchema, type FaqItem } from '../ui/faqSchema'
 
 export interface ServiceSection {
   h2: string
@@ -20,11 +22,12 @@ export interface ServicePageProps {
   serviceDescription: string
   priceText?: string
   relatedLinks: { to: string; label: string }[]
+  faqs?: FaqItem[]
 }
 
 export default function ServicePage({
   metaTitle, metaDescription, canonical, eyebrow, h1, intro,
-  sections, serviceName, serviceDescription, priceText, relatedLinks,
+  sections, serviceName, serviceDescription, priceText, relatedLinks, faqs,
 }: ServicePageProps) {
   useEffect(() => {
     window.scrollTo({ top: 0 })
@@ -55,7 +58,7 @@ export default function ServicePage({
         title={metaTitle}
         description={metaDescription}
         canonical={canonical}
-        schemas={[serviceLd, breadcrumbLd]}
+        schemas={faqs?.length ? [serviceLd, breadcrumbLd, faqSchema(faqs)] : [serviceLd, breadcrumbLd]}
       />
 
       <main id="main" className="page-main">
@@ -114,6 +117,23 @@ export default function ServicePage({
             </div>
           </div>
         </section>
+
+        {faqs?.length ? (
+          <section className="section surface--light" data-surface="light" aria-labelledby="service-faq">
+            <div className="container">
+              <div className="split">
+                <header className="split__side">
+                  <p className="eyebrow" data-reveal="fade">FAQ</p>
+                  <h2 id="service-faq" data-reveal="blur">Häufige Fragen</h2>
+                  <p className="split__lead" data-reveal="fade">
+                    Antworten rund um {serviceName}.
+                  </p>
+                </header>
+                <FaqList items={faqs} idPrefix="service-faq" />
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         {/* CTA */}
         <section className="section surface--dark" data-surface="dark" aria-labelledby="service-cta">
