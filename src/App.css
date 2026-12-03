@@ -625,6 +625,11 @@
   .hero {
     padding-bottom: 2.5rem;
   }
+  /* Das Visual ist auf 2:1 begrenzt. Auf hohen Bildschirmen würde eine
+     Mindesthöhe von 100svh sonst eine Lücke zwischen Visual und Text erzeugen. */
+  .hero__grid {
+    min-height: 0;
+  }
   .hero__visual {
     flex: 0 1 auto;
     aspect-ratio: 2 / 1;
@@ -645,7 +650,7 @@
   .hero__copy {
     grid-template-columns: repeat(12, minmax(0, 1fr));
     align-items: end;
-    margin-top: auto;
+    margin-top: 0;
     padding-top: 2.5rem;
   }
   .hero__copy h1 {

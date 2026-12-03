@@ -3,14 +3,14 @@ import ServicePage from './ServicePage'
 export default function HomepageErstellen() {
   return (
     <ServicePage
-      metaTitle="Homepage erstellen lassen: Festpreis ab 1.200 € | Arkvyn"
-      metaDescription="Homepage erstellen lassen: Festpreis ab 1.200 €, transparente Pakete und voller Quellcode-Besitz für Selbstständige und Unternehmen, deutschlandweit remote."
+      metaTitle="Homepage erstellen lassen in Lübeck ab 1.200 € | Arkvyn"
+      metaDescription="Homepage erstellen lassen: Festpreis ab 1.200 €, transparente Pakete und voller Quellcode-Besitz für Selbstständige und Unternehmen in Lübeck und deutschlandweit."
       canonical="https://arkvyn.de/homepage-erstellen-lassen"
       eyebrow="Homepage erstellen lassen"
       h1={<>Homepage erstellen lassen <span className="text-soft">zum Festpreis</span>, ohne Überraschungen</>}
-      intro="Sie brauchen eine professionelle Homepage, wollen sich aber nicht mit Baukästen, Technik und Kleingedrucktem beschäftigen? Ich übernehme das komplett: von der Struktur über Design und Entwicklung bis zum Livegang, zum vorher vereinbarten Festpreis."
+      intro="Sie brauchen eine professionelle Homepage, wollen sich aber nicht mit Baukästen, Technik und Kleingedrucktem beschäftigen? Als Webentwickler aus Lübeck übernehme ich das komplett: von der Struktur über Design und Entwicklung bis zum Livegang, zum vorher vereinbarten Festpreis."
       serviceName="Homepage-Erstellung"
-      serviceDescription="Professionelle Homepage-Erstellung zum Festpreis: Landingpages ab 1.200 €, Business-Websites ab 2.800 €, inklusive responsivem Design, Kontaktformular und SEO-Grundlagen. Deutschlandweit."
+      serviceDescription="Professionelle Homepage-Erstellung zum Festpreis: Landingpages ab 1.200 €, Business-Websites ab 2.800 €, inklusive responsivem Design, Kontaktformular und SEO-Grundlagen. Aus Lübeck, deutschlandweit."
       priceText="Die Landingpage (eine Seite, Kontaktformular, SEO-Grundlagen, zwei Revisionsrunden) kostet ab 1.200 € einmalig. Die Business-Website mit 3 bis 5 Seiten, CMS-Anbindung und drei Revisionsrunden gibt es ab 2.800 €. Nicht enthalten sind Texte, Bilder und Hosting, dabei berate ich Sie aber gern."
       relatedLinks={[
         { to: '/webdesign', label: 'Webdesign & Webentwicklung' },

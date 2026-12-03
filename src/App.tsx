@@ -12,6 +12,7 @@ import Kontakt from './components/Kontakt'
 import Footer from './components/Footer'
 import Seo from './components/Seo'
 import { useReveal } from './components/ui/useReveal'
+import { faqSchema } from './components/ui/faqSchema'
 import { faqs } from './faqData'
 
 // Unterseiten aus dem Haupt-Bundle heraushalten
@@ -84,15 +85,7 @@ const homeSchemas: Record<string, unknown>[] = [
     publisher: { '@id': ORG_ID },
     author: { '@id': PERSON_ID },
   },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(faq => ({
-      '@type': 'Question',
-      name: faq.q,
-      acceptedAnswer: { '@type': 'Answer', text: faq.a },
-    })),
-  },
+  faqSchema(faqs),
   {
     '@context': 'https://schema.org',
     '@type': 'Person',

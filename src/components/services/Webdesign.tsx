@@ -3,14 +3,14 @@ import ServicePage from './ServicePage'
 export default function Webdesign() {
   return (
     <ServicePage
-      metaTitle="Webdesign & Webentwicklung: schnell und SEO-stark | Arkvyn"
+      metaTitle="Webdesign Lübeck: individuelle Websites vom Entwickler | Arkvyn"
       metaDescription="Webdesign vom Entwickler: individuelle Websites mit React und TypeScript statt Baukasten. Schnell, responsiv, mit SEO-Grundlagen. Remote oder vor Ort in Lübeck."
       canonical="https://arkvyn.de/webdesign"
       eyebrow="Webdesign & Webentwicklung"
-      h1={<>Webdesign, das <span className="text-soft">verkauft</span>, nicht nur gut aussieht</>}
-      intro="Eine Website ist Ihr wichtigster Vertriebsmitarbeiter: rund um die Uhr erreichbar, deutschlandweit sichtbar. Ich entwickle individuelle Websites mit moderner Technik, handgeschrieben statt aus dem Baukasten, mit Fokus auf Ladezeit, Suchmaschinen und Nutzerführung."
+      h1={<>Webdesign aus Lübeck, das <span className="text-soft">verkauft</span>, nicht nur gut aussieht</>}
+      intro="Eine Website ist Ihr wichtigster Vertriebsmitarbeiter: rund um die Uhr erreichbar, deutschlandweit sichtbar. Von Lübeck aus entwickle ich individuelle Websites mit moderner Technik, handgeschrieben statt aus dem Baukasten, mit Fokus auf Ladezeit, Suchmaschinen und Nutzerführung."
       serviceName="Webdesign & Webentwicklung"
-      serviceDescription="Individuelles Webdesign und Webentwicklung mit React und TypeScript: responsive Websites mit schnellen Ladezeiten und SEO-Grundlagen für Unternehmen in ganz Deutschland."
+      serviceDescription="Individuelles Webdesign und Webentwicklung mit React und TypeScript: responsive Websites mit schnellen Ladezeiten und SEO-Grundlagen für Unternehmen in Lübeck, Hamburg, Kiel und ganz Deutschland."
       priceText="Eine professionelle Landingpage gibt es ab 1.200 € zum Festpreis, eine vollwertige Business-Website ab 2.800 €. Individuelle Webanwendungen kalkuliere ich transparent nach Aufwand ab 90 €/Std."
       relatedLinks={[
         { to: '/homepage-erstellen-lassen', label: 'Homepage erstellen lassen' },

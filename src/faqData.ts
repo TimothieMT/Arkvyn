@@ -16,7 +16,7 @@ export const faqs = [
     a: 'Ja. Ich arbeite remote in ganz Deutschland und treffe Kunden auf Wunsch persönlich in Lübeck, Hamburg, Kiel und Schleswig-Holstein.',
   },
   {
-    q: 'Wie finde ich einen guten Softwareentwickler in Lübeck?',
+    q: 'Wie finde ich den passenden Softwareentwickler für mein Projekt?',
     a: 'Achten Sie auf praktische Erfahrung, klare Kommunikation und darauf, dass die Chemie stimmt. Ich bringe mehr als sechs Jahre Erfahrung in Webentwicklung, Digitalisierung und App-Entwicklung mit und bespreche Ihr Vorhaben gern unverbindlich.',
   },
 ]
