@@ -9,6 +9,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f1f1f1" />
 
+    <!-- Beim Neuladen immer oben starten: keine wiederhergestellte Scrollposition und kein
+         Sprung zu einem Anker wie #kontakt. Läuft vor dem Body, damit der Browser gar nicht erst springt.
+         Normale Aufrufe von Deep-Links (z. B. arkvyn.de/#kontakt) bleiben unberührt. -->
+    <script>
+      (function () {
+        var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0]
+        if (nav && nav.type === 'reload') {
+          history.scrollRestoration = 'manual'
+          if (location.hash) {
+            history.replaceState(null, '', location.pathname + location.search)
+            // Chrome springt trotzdem zum ursprünglich angefragten Anker, daher aktiv zurücksetzen.
+            var top = function () { window.scrollTo(0, 0) }
+            document.addEventListener('DOMContentLoaded', top)
+            window.addEventListener('load', top)
+          }
+        }
+      })()
+    </script>
+
     <!-- Seitenspezifische SEO-Tags werden pro Route mit Helmet gesetzt. -->
     <meta name="author" content="Tim Tolk, Arkvyn" />
     <meta name="google-site-verification" content="Lrr2NNOZ2DnnSa1IHJCfkGnWteeLrv0PMSO7i1oLYzM" />
