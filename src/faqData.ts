@@ -1,7 +1,7 @@
 export const faqs = [
   {
     q: 'Was kostet eine professionelle Website?',
-    a: 'Eine Landingpage gibt es ab 1.200 €, eine vollständige Unternehmenswebsite ab 2.800 €. In einem kostenlosen Erstgespräch kläre ich mit Ihnen, was Sie brauchen und welcher Preis realistisch ist.',
+    a: 'Eine Landingpage gibt es ab 1.200 €, eine vollständige Unternehmenswebsite ab 2.800 €. In einem kostenlosen Erstgespräch kläre ich mit Ihnen, was Sie brauchen und welcher Preis realistisch ist. Die Preise sind Endpreise, als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer.',
   },
   {
     q: 'Welche Leistungen bietet Arkvyn?',

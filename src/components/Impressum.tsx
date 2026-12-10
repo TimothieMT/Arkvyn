@@ -37,6 +37,14 @@ export default function Impressum() {
         </section>
 
         <section className="legal-section">
+          <h2>Umsatzsteuer</h2>
+          <p>
+            Als Kleinunternehmer im Sinne von § 19 UStG berechne ich keine Umsatzsteuer und
+            weise sie auf Rechnungen nicht aus.
+          </p>
+        </section>
+
+        <section className="legal-section">
           <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
           <address>
             <p>Tim Tolk</p>

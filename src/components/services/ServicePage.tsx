@@ -110,6 +110,7 @@ export default function ServicePage({
                       {priceText}{' '}
                       Alle Pakete und Konditionen finden Sie unter{' '}
                       <a href="/#preise" className="text-link">Preise &amp; Pakete</a>.
+                      Die Preise sind Endpreise, nach § 19 UStG berechne ich keine Umsatzsteuer.
                     </p>
                   </div>
                 </section>
