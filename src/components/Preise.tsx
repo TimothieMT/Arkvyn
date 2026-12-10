@@ -104,6 +104,9 @@ export default function Preise() {
             berechne ich separat oder über das Paket{' '}
             <Link to="/website-wartung" className="text-link">Wartung &amp; Betreuung</Link>.
           </p>
+          <p className="footnote">
+            Alle Preise sind Endpreise. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer.
+          </p>
 
           <div className="btn-row price-actions">
             <a href="#kontakt" className="btn btn--primary">Kostenloses Erstgespräch</a>
