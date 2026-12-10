@@ -11,7 +11,7 @@ export default function NotFound() {
           <h1>
             Seite nicht gefunden
             <br />
-            <span className="text-soft">Die angeforderte Seite existiert nicht oder wurde verschoben.</span>
+            <span className="text-soft">Diese Seite gibt es nicht oder nicht mehr.</span>
           </h1>
           <div className="btn-row">
             <Link to="/" className="btn btn--ink">Zur Startseite</Link>

@@ -8,26 +8,28 @@ export default function FullStackEntwicklung() {
       canonical="https://arkvyn.de/full-stack-entwicklung"
       eyebrow="Full-Stack-Entwicklung"
       h1={<>Full-Stack-Entwicklung: Frontend, Backend und API <span className="text-soft">aus einer Hand</span></>}
-      intro="Viele Projekte scheitern nicht an der Idee, sondern an der Schnittstelle: zwischen Design und Technik, zwischen Frontend und Backend, zwischen Anforderung und Umsetzung. Als Full-Stack-Entwickler schließe ich diese Lücken: von der React-Oberfläche bis zur Datenbankabfrage, alles aus einer Hand."
+      intro="In vielen Projekten hakt es an den Übergängen, etwa zwischen Design und Technik oder zwischen Frontend und Backend. Als Full-Stack-Entwickler baue ich beide Seiten selbst, von der React-Oberfläche bis zur Datenbankabfrage. Dadurch gibt es weniger Übergaben, an denen etwas verloren geht."
       serviceName="Full-Stack-Webentwicklung"
       serviceDescription="Full-Stack-Entwicklung mit React, TypeScript und Node.js: skalierbare Webanwendungen von der UI bis zur Datenbank, REST-APIs und Backend-Services für Start-ups und Unternehmen deutschlandweit."
-      priceText="Full-Stack-Projekte kalkuliere ich transparent nach Aufwand ab 90 €/Std. Für klar umrissene Webanwendungen erstelle ich gerne ein Festpreisangebot nach einem kostenlosen Erstgespräch."
+      priceText="Full-Stack-Projekte rechne ich nach Aufwand ab, ab 90 €/Std. Wenn der Umfang einer Webanwendung feststeht, mache ich Ihnen nach dem kostenlosen Erstgespräch gern ein Festpreisangebot."
       relatedLinks={[
         { to: '/webdesign', label: 'Webdesign & Webentwicklung' },
         { to: '/backend-entwicklung', label: 'Backend & Datenarchitektur' },
+        { to: '/mvp-entwicklung', label: 'MVP-Entwicklung' },
+        { to: '/software-modernisierung', label: 'Software-Modernisierung' },
       ]}
       sections={[
         {
-          h2: 'Was Full-Stack-Entwicklung konkret bedeutet',
+          h2: 'Was Full-Stack-Entwicklung bedeutet',
           paragraphs: [
-            'Full-Stack bedeutet: Eine Person oder ein kleines Team beherrscht den gesamten technischen Stapel, von der Benutzeroberfläche im Browser bis zur Datenbank auf dem Server. Das verkürzt Abstimmungswege, erhöht die Konsistenz und macht Ihre Anwendung wartbarer.',
-            'In der Praxis umfasst das: responsives Frontend mit React und TypeScript, RESTful oder GraphQL-APIs mit Node.js oder Go, Datenbankanbindung (PostgreSQL, MongoDB), Authentifizierung, Deployment und Monitoring. Kein Übergabeproblem zwischen Frontend- und Backend-Teams, weil es nur ein Team gibt.',
+            'Full-Stack heißt, dass eine Person oder ein kleines Team die gesamte Technik abdeckt, von der Oberfläche im Browser bis zur Datenbank auf dem Server. Abstimmungen gehen dadurch schneller, und die Anwendung ist am Ende einheitlicher gebaut und leichter zu warten.',
+            'Bei mir gehören dazu ein responsives Frontend mit React und TypeScript, REST- oder GraphQL-APIs mit Node.js oder Go und die Datenbank dahinter (PostgreSQL oder MongoDB). Authentifizierung, Deployment und Monitoring übernehme ich ebenfalls. Übergaben zwischen einem Frontend- und einem Backend-Team entfallen, weil beides bei mir liegt.',
           ],
         },
         {
           h2: 'Technologie-Stack im Überblick',
           paragraphs: [
-            'Ich wähle Technologien nach Anforderung, nicht nach Gewohnheit. Der folgende Stack hat sich in Produktionsprojekten bewährt:',
+            'Welche Technik ich einsetze, hängt vom Projekt ab. Mit diesen Werkzeugen habe ich in produktiven Projekten gute Erfahrungen gemacht:',
           ],
           bullets: [
             'Frontend: React 18/19, TypeScript, Vite, MUI, TailwindCSS, React Router',
@@ -41,15 +43,15 @@ export default function FullStackEntwicklung() {
         {
           h2: 'Von der Anforderung zur produktionsreifen Anwendung',
           paragraphs: [
-            'Ich begleite Projekte von der ersten Konzeptskizze bis zum Go-live und darüber hinaus. Das bedeutet: Anforderungsanalyse und Architekturentscheidungen zu Beginn, iterative Entwicklung mit frühen Demo-Versionen, Code-Reviews und automatisierte Tests als Standard, kein Wegwerfcode.',
-            'Das Ergebnis ist eine Anwendung, die nicht nur beim Launch funktioniert, sondern auch in sechs Monaten noch wartbar und erweiterbar ist, von Ihrem Team oder von mir.',
+            'Ich bin von der ersten Skizze bis zum Go-live dabei und auf Wunsch auch danach. Am Anfang klären wir die Anforderungen und legen die Architektur fest. Dann entwickle ich in kurzen Schritten, und Sie bekommen früh Versionen zum Ausprobieren. Code-Reviews und automatisierte Tests gehören bei mir immer dazu.',
+            'So lässt sich die Anwendung auch ein halbes Jahr nach dem Launch noch gut warten und erweitern, von Ihrem Team oder von mir.',
           ],
         },
         {
-          h2: 'Referenz: Produkterfahrung aus echten Projekten',
+          h2: 'Woher meine Erfahrung kommt',
           paragraphs: [
-            'Meine Full-Stack-Erfahrung kommt nicht nur aus Freelance-Projekten. Als Entwickler einer großen Full-Service-Internetagentur (über 750 Kunden) habe ich Frontends nach Design-Vorgaben umgesetzt, API-Schnittstellen zu Drittsystemen angebunden und eigene Backendsysteme entwickelt.',
-            'Dazu kommt die Entwicklung eines cloudbasierten Logistiksystems mit Java-Backend und React-Frontend sowie aktuelle Produkterfahrung in der KI-Entwicklung. Diese Breite kommt Ihrem Projekt zugute: Ich kenne die Fallstricke auf jeder Ebene des Stacks.',
+            'Bei einer großen Full-Service-Internetagentur mit über 750 Kunden habe ich Frontends nach Designvorgaben umgesetzt, Schnittstellen zu Drittsystemen angebunden und eigene Backendsysteme entwickelt.',
+            'Später habe ich an einem cloudbasierten Logistiksystem mit Java-Backend und React-Frontend gearbeitet, und aktuell entwickle ich eine KI-Chat-App mit React Native und einem TypeScript-Backend. Ich habe also auf jeder Ebene des Stacks schon Fehler gesehen und weiß, wo man aufpassen muss.',
           ],
         },
       ]}

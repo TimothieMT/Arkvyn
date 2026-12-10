@@ -35,7 +35,7 @@ export default function Kontakt() {
 
       if (res.ok && data.success) {
         setStatus('success')
-        setFeedback('Ihre Nachricht wurde erfolgreich gesendet. Ich melde mich bald!')
+        setFeedback('Danke, Ihre Nachricht ist angekommen. Ich melde mich in Kürze.')
         setName(''); setEmail(''); setBetreff(''); setNachricht('')
       } else {
         setStatus('error')
@@ -56,9 +56,8 @@ export default function Kontakt() {
           <p className="eyebrow" data-reveal="fade">Kontakt</p>
           <h2 id="kontakt-heading" data-reveal="blur">Kontakt aufnehmen</h2>
           <p className="split__lead" data-reveal="fade">
-            Sie haben ein Projekt im Kopf oder möchten mehr über meine
-            Leistungen erfahren? Schreiben Sie mir und ich melde mich innerhalb
-            von 24 Stunden.
+            Schreiben Sie mir, worum es geht, oder rufen Sie einfach an.
+            Ich melde mich innerhalb von 24 Stunden.
           </p>
 
           <dl className="contact-list" data-reveal="lift">

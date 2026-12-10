@@ -7,28 +7,28 @@ const services: { num: string; title: string; desc: string; to: string; tone: To
   {
     num: '01',
     title: 'Webdesign & Webentwicklung',
-    desc: 'Ich entwickle Websites, die zu Ihrem Angebot passen: von der klaren Landingpage bis zur umfangreichen Webanwendung.',
+    desc: 'Websites, die zu Ihrem Angebot passen. Das kann eine einzelne Landingpage sein oder eine größere Webanwendung.',
     to: '/webdesign',
     tone: 'card',
   },
   {
     num: '02',
     title: 'Full-Stack-Entwicklung',
-    desc: 'Webanwendungen mit React, TypeScript und Node.js, vom Frontend bis zur API und zum Backend.',
+    desc: 'Webanwendungen mit React, TypeScript und Node.js. Frontend, API und Backend baue ich dabei selbst.',
     to: '/full-stack-entwicklung',
     tone: 'primary',
   },
   {
     num: '03',
     title: 'Backend & Datenarchitektur',
-    desc: 'Saubere Backend-Systeme mit Java, Go, Python oder Node.js, inklusive Datenbanken und Datenpipelines.',
+    desc: 'Backends mit Java, Go, Python oder Node.js, dazu Datenbanken und Datenpipelines.',
     to: '/backend-entwicklung',
     tone: 'secondary',
   },
   {
     num: '04',
     title: 'KI & Automatisierung',
-    desc: 'Ich integriere Sprachmodelle in bestehende Anwendungen und automatisiere Abläufe, Datenextraktion und Matching.',
+    desc: 'Ich baue Sprachmodelle in bestehende Anwendungen ein und automatisiere Abläufe, etwa das Auslesen von Dokumenten oder das Zuordnen von Anfragen.',
     to: '/ki-integration',
     tone: 'subtle',
   },
@@ -42,16 +42,58 @@ const services: { num: string; title: string; desc: string; to: string; tone: To
   {
     num: '06',
     title: 'DevOps & Infrastruktur',
-    desc: 'Ich kümmere mich um Deployment und Hosting mit Docker, Kubernetes und Hetzner sowie um Ihre CI/CD-Pipeline.',
+    desc: 'Deployment und Hosting mit Docker, Kubernetes, Hetzner und Cloudflare. Dazu gehören CI/CD-Pipelines, Monitoring, Backups und hochverfügbare Setups über mehrere Server.',
     to: '/devops-infrastruktur',
     tone: 'subtle',
   },
   {
     num: '07',
     title: 'IT-Beratung',
-    desc: 'Praktische IT-Beratung von der ersten Idee bis zur technischen Umsetzung.',
+    desc: 'Ich helfe bei technischen Entscheidungen, etwa bei der Wahl der Technologie oder der Frage, ob Sie kaufen oder selbst bauen.',
     to: '/it-beratung',
     tone: 'card',
+  },
+  {
+    num: '08',
+    title: 'KI-Beratung, Coaching & Seminare',
+    desc: 'Für Softwareunternehmen: Coaching zu KI und LLMs, Seminare fürs Team und Hilfe bei Personalfragen und der Suche nach passenden Entwicklern.',
+    to: '/ki-beratung',
+    tone: 'primary',
+  },
+]
+
+// Zweite Reihe: Leistungen rund um bestehende Software. Bewusst als schlanke Liste
+// statt weiterer Karten, damit das Raster oben nicht überladen wirkt.
+const moreServices: { title: string; desc: string; to: string }[] = [
+  {
+    title: 'Website-Wartung & Betreuung',
+    desc: 'Updates, Backups und Monitoring im Monatspaket, dazu schnelle Hilfe im Notfall.',
+    to: '/website-wartung',
+  },
+  {
+    title: 'Code-Audit & Review',
+    desc: 'Code, Performance und Sicherheit geprüft, mit Bericht und Maßnahmenliste zum Festpreis.',
+    to: '/code-audit',
+  },
+  {
+    title: 'Software-Modernisierung',
+    desc: 'Altsysteme schrittweise erneuern und verwaiste Projekte übernehmen.',
+    to: '/software-modernisierung',
+  },
+  {
+    title: 'Barrierefreie Website',
+    desc: 'BFSG-Check nach WCAG 2.1 und die Umsetzung der Korrekturen im Code.',
+    to: '/barrierefreie-website',
+  },
+  {
+    title: 'MVP-Entwicklung',
+    desc: 'Vom Konzept zum ersten nutzbaren Produkt in wenigen Wochen.',
+    to: '/mvp-entwicklung',
+  },
+  {
+    title: 'CTO auf Zeit',
+    desc: 'Technische Leitung an festen Tagen im Monat, inklusive Mentoring für Ihr Team.',
+    to: '/cto-auf-zeit',
   },
 ]
 
@@ -64,7 +106,7 @@ export default function Angebot() {
           Webentwicklung, Apps &amp; KI: was ich für Sie entwickle
         </h2>
         <p className="section-head__lead" data-reveal="fade">
-          Sie erzählen mir, was Sie vorhaben. Gemeinsam klären wir, was sinnvoll ist und wie ich es umsetze.
+          Sie erzählen mir, was Sie vorhaben. Dann überlegen wir zusammen, was davon sinnvoll ist und wie ich es umsetze.
         </p>
       </header>
 
@@ -84,11 +126,27 @@ export default function Angebot() {
             </div>
           </li>
         ))}
-        <li className="service-card service-card--ink" data-reveal="lift">
-          <span className="service-card__num">08</span>
+        <li className="service-more" data-reveal="lift">
+          <h3>Außerdem: prüfen, betreuen, begleiten</h3>
+          <ul className="service-more__list">
+            {moreServices.map(service => (
+              <li key={service.to}>
+                <Link to={service.to}>
+                  {service.title}
+                  <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </Link>
+                <p>{service.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </li>
+        <li className="service-card service-card--ink service-card--wide" data-reveal="lift">
+          <span className="service-card__num">09</span>
           <div>
             <h3>Etwas anderes im Kopf?</h3>
-            <p>Erzählen Sie mir von Ihrem Vorhaben. Im kostenlosen Erstgespräch klären wir, wie ich helfen kann.</p>
+            <p>Schreiben Sie mir, worum es geht. Das Erstgespräch kostet nichts, und danach wissen wir beide, ob ich der Richtige dafür bin.</p>
             <a href="#kontakt" className="service-card__link">
               Erstgespräch anfragen
               <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none">

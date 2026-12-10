@@ -4,6 +4,7 @@ const highlights = [
   'Webentwicklung & Webdesign',
   'Full-Stack- & Backend-Entwicklung',
   'KI-/LLM-Integration',
+  'KI-Coaching & Seminare',
   'REST-APIs & Microservices',
   'DevOps & Infrastruktur',
 ]
@@ -14,7 +15,7 @@ const credentials = [
   { label: 'Frontend', value: 'React, TypeScript' },
   { label: 'Backend', value: 'Node.js, Go, Java, Python' },
   { label: 'Datenbanken', value: 'PostgreSQL, MongoDB' },
-  { label: 'Infrastruktur', value: 'Docker, Kubernetes, Hetzner' },
+  { label: 'Infrastruktur', value: 'Docker, Kubernetes, Hetzner, Cloudflare' },
   { label: 'Spezialisierung', value: 'KI/LLM, Automatisierung' },
 ]
 
@@ -29,20 +30,22 @@ export default function UeberMich() {
           </h2>
           <div className="prose" data-reveal="lift">
             <p>
-              Ich bin Tim Tolk, Web- und Softwareentwickler aus Lübeck. Mein Schwerpunkt liegt auf
-              datengetriebenen Webanwendungen und digitalen Plattformen.
+              Ich bin Tim Tolk, Web- und Softwareentwickler aus Lübeck. Am meisten Erfahrung habe ich
+              mit Webanwendungen und Plattformen, in denen viele Daten zusammenlaufen.
             </p>
             <p>
-              Mit <strong>Arkvyn</strong> verfolge ich ein klares Ziel:
-              komplexe technische Herausforderungen in einfache, elegante Lösungen
-              zu verwandeln, von der Architektur über APIs bis zur Benutzeroberfläche.
+              Unter dem Namen <strong>Arkvyn</strong> arbeite ich als Freelancer.
+              Ich kümmere mich um das ganze System, also um Architektur, APIs und
+              Oberfläche, und halte es dabei so einfach wie möglich.
             </p>
             <p>
-              Mein Stack reicht von React &amp; TypeScript im Frontend über Node.js,
-              Java, Go und Python im Backend bis zu PostgreSQL, MongoDB und
-              Cloud-Infrastruktur mit Docker &amp; Hetzner. Ich unterstütze Start-ups und Unternehmen
-              bei Entwicklung, Automatisierung und IT-Beratung, remote in ganz Deutschland sowie
-              auf Wunsch vor Ort in Lübeck, Hamburg und Kiel.
+              Im Frontend arbeite ich mit React und TypeScript, im Backend mit Node.js,
+              Java, Go und Python. Daten liegen bei mir meist in PostgreSQL oder MongoDB,
+              und gehostet wird mit Docker bei Hetzner. Meine Kunden sind Start-ups und
+              Unternehmen, für die ich entwickle, automatisiere und berate. Das geht remote
+              in ganz Deutschland, in Lübeck, Hamburg und Kiel auch vor Ort. Softwareunternehmen
+              biete ich außerdem KI-Coaching, Seminare zum Arbeiten mit KI und Unterstützung
+              bei Personalfragen im Entwicklerteam an.
             </p>
           </div>
           <ul className="numbered-list">
@@ -73,7 +76,7 @@ export default function UeberMich() {
           </dl>
           <p className="profile__foot">
             <span className="status-dot" aria-hidden="true" />
-            Verfügbar für neue Projekte, kostenloses Erstgespräch auf Anfrage.
+            Ich habe Zeit für neue Projekte. Das Erstgespräch ist kostenlos.
           </p>
         </aside>
       </div>

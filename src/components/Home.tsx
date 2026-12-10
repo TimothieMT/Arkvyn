@@ -57,9 +57,9 @@ export default function Home() {
           </h1>
           <div className="hero__aside">
             <p data-reveal="fade" data-reveal-delay="450">
-              Sie haben eine Idee oder ein konkretes Problem? Ich entwickle die
-              passende Website oder Anwendung remote in ganz Deutschland oder
-              persönlich in Lübeck, Hamburg und Kiel.
+              Ich baue Websites und Webanwendungen für Selbstständige, Start-ups
+              und Unternehmen. Meist arbeite ich remote, in Lübeck, Hamburg und
+              Kiel komme ich auch gern persönlich vorbei.
             </p>
             <div className="btn-row">
               <a href="#angebot" className="btn btn--ink" data-reveal="lift" data-reveal-delay="550">
