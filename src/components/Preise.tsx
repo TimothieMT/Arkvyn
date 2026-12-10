@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Section from './ui/Section'
 
 const packages = [
@@ -5,7 +6,7 @@ const packages = [
     name: 'Landingpage',
     price: 'ab 1.200 €',
     unit: 'Festpreis',
-    desc: 'Eine professionelle einseitige Webpräsenz, ideal für Selbstständige, Start-ups und Produktlaunches.',
+    desc: 'Eine einzelne Seite für Ihr Angebot. Passt gut für Selbstständige, Start-ups und Produktlaunches.',
     features: ['Eine responsive Seite', 'Kontaktformular', 'Mobile-optimiert', 'SEO-Grundlagen', '2 Revisionsrunden'],
   },
   {
@@ -13,20 +14,39 @@ const packages = [
     price: 'ab 2.800 €',
     unit: 'Festpreis',
     badge: 'Beliebt',
-    desc: 'Vollwertige Unternehmenswebsite mit mehreren Seiten und Content-Management für Ihre langfristige Online-Präsenz.',
+    desc: 'Unternehmenswebsite mit mehreren Seiten und einem CMS, damit Sie Inhalte selbst pflegen können.',
     features: ['3-5 responsive Seiten', 'CMS-Anbindung', 'SEO-Grundlagen', 'Kontaktformular', 'Für Webanalyse vorbereitet', '3 Revisionsrunden'],
+  },
+  {
+    name: 'Wartung & Betreuung',
+    price: 'ab 89 €',
+    unit: 'pro Monat',
+    desc: 'Laufende Pflege Ihrer Website oder Webanwendung, auch wenn ich sie nicht gebaut habe.',
+    features: ['Updates & Sicherheitspatches', 'Backups', 'Monitoring', 'Kleine Änderungen inklusive'],
+  },
+  {
+    name: 'Code- & Website-Audit',
+    price: 'ab 900 €',
+    unit: 'Festpreis',
+    desc: 'Ich prüfe Code, Performance, Sicherheit oder Barrierefreiheit. Sie bekommen einen schriftlichen Bericht und eine Maßnahmenliste, sortiert nach Dringlichkeit.',
   },
   {
     name: 'Individuelle Projekte & Beratung',
     price: 'ab 90 €',
     unit: 'pro Stunde',
-    desc: 'Webanwendungen, Backends, Integrationen und IT-Beratung. Je nach Umfang und Komplexität erstelle ich ein individuelles Angebot.',
+    desc: 'Webanwendungen, MVPs, Backends, Integrationen, die Modernisierung von Altsystemen und IT-Beratung. Für größere Vorhaben bekommen Sie vorab ein Angebot.',
   },
   {
     name: 'KI- & LLM-Projekte',
     price: 'ab 110 €',
     unit: 'pro Stunde',
-    desc: 'Integration von Sprachmodellen, Automatisierung und Datenextraktion in Ihre bestehenden Anwendungen.',
+    desc: 'Sprachmodelle in bestehende Anwendungen einbauen, Abläufe automatisieren und Daten aus Dokumenten auslesen.',
+  },
+  {
+    name: 'KI-Coaching & Seminare',
+    price: 'ab 110 €',
+    unit: 'pro Stunde',
+    desc: 'Coaching für Softwareunternehmen, CTO auf Zeit und Begleitung bei Entwickler-Personal und passenden Bewerbern. Seminare zu KI-gestütztem Arbeiten kalkuliere ich nach Format.',
   },
 ]
 
@@ -38,7 +58,7 @@ export default function Preise() {
           <p className="eyebrow" data-reveal="fade">Preise &amp; Pakete</p>
           <h2 id="preise-heading" data-reveal="blur">Website erstellen lassen zum Festpreis</h2>
           <p className="split__lead" data-reveal="fade">
-            Klare Pakete für Websites, transparent kalkuliert und ohne versteckte Kosten.
+            Für Websites, Wartung und Audits gibt es feste Pakete. Was es kostet, wissen Sie vor dem Start.
           </p>
         </header>
 
@@ -80,7 +100,9 @@ export default function Preise() {
           </div>
 
           <p className="footnote">
-            * Nicht enthalten: Texte, Bilder und Hosting. Änderungen nach Abnahme werden separat berechnet.
+            * In den Website-Paketen nicht enthalten: Texte, Bilder und Hosting. Änderungen nach Abnahme
+            berechne ich separat oder über das Paket{' '}
+            <Link to="/website-wartung" className="text-link">Wartung &amp; Betreuung</Link>.
           </p>
 
           <div className="btn-row price-actions">

@@ -141,8 +141,8 @@ export default function ServicePage({
             <div>
               <h2 id="service-cta" data-reveal="blur">Sprechen Sie mit mir über Ihr Projekt</h2>
               <p data-reveal="fade">
-                Schildern Sie mir Ihr Vorhaben in einem kostenlosen Erstgespräch.
-                Ich melde mich innerhalb von 24 Stunden.
+                Erzählen Sie mir, was Sie vorhaben. Das Erstgespräch ist kostenlos,
+                und ich melde mich innerhalb von 24 Stunden.
               </p>
             </div>
             <a href="/#kontakt" className="btn btn--light" data-reveal="lift">

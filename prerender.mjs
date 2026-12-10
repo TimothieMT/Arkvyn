@@ -1,5 +1,5 @@
 // prerender.mjs
-// Runs after `vite build` — starts a static server with SPA fallback, visits
+// Runs after `vite build`: starts a static server with SPA fallback, visits
 // each route with Puppeteer, and writes the fully-rendered HTML into dist/.
 // Nginx's `try_files $uri $uri/index.html /index.html` then serves the
 // prerendered files directly to Googlebot without needing JS execution.
@@ -38,6 +38,13 @@ const routes = [
   '/devops-infrastruktur',
   '/api-integration',
   '/it-beratung',
+  '/ki-beratung',
+  '/website-wartung',
+  '/code-audit',
+  '/cto-auf-zeit',
+  '/software-modernisierung',
+  '/barrierefreie-website',
+  '/mvp-entwicklung',
   '/impressum',
   '/datenschutz',
   '/__not-found__',
@@ -49,8 +56,8 @@ const SITE = 'https://arkvyn.de'
 const SERVICE = 'src/components/services'
 const sitemapRoutes = {
   '/': ['src/App.tsx', 'src/faqData.ts', 'src/components/Home.tsx', 'src/components/Angebot.tsx',
-    'src/components/Preise.tsx', 'src/components/UeberMich.tsx', 'src/components/Referenzen.tsx',
-    'src/components/Faq.tsx', 'src/components/Kontakt.tsx'],
+    'src/components/Beratung.tsx', 'src/components/Preise.tsx', 'src/components/UeberMich.tsx',
+    'src/components/Referenzen.tsx', 'src/components/Faq.tsx', 'src/components/Kontakt.tsx'],
   '/webdesign': [`${SERVICE}/Webdesign.tsx`, `${SERVICE}/ServicePage.tsx`],
   '/homepage-erstellen-lassen': [`${SERVICE}/HomepageErstellen.tsx`, `${SERVICE}/ServicePage.tsx`],
   '/ki-integration': [`${SERVICE}/KiIntegration.tsx`, `${SERVICE}/ServicePage.tsx`],
@@ -59,6 +66,13 @@ const sitemapRoutes = {
   '/devops-infrastruktur': [`${SERVICE}/DevopsInfrastruktur.tsx`, `${SERVICE}/ServicePage.tsx`],
   '/api-integration': [`${SERVICE}/ApiIntegration.tsx`, `${SERVICE}/ServicePage.tsx`],
   '/it-beratung': [`${SERVICE}/ItBeratung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/ki-beratung': [`${SERVICE}/KiBeratung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/website-wartung': [`${SERVICE}/WebsiteWartung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/code-audit': [`${SERVICE}/CodeAudit.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/cto-auf-zeit': [`${SERVICE}/CtoAufZeit.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/software-modernisierung': [`${SERVICE}/SoftwareModernisierung.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/barrierefreie-website': [`${SERVICE}/BarrierefreieWebsite.tsx`, `${SERVICE}/ServicePage.tsx`],
+  '/mvp-entwicklung': [`${SERVICE}/MvpEntwicklung.tsx`, `${SERVICE}/ServicePage.tsx`],
 }
 
 function lastModified(files) {

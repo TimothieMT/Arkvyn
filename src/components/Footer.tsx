@@ -15,15 +15,25 @@ const navItems = [
   { id: 'kontakt', label: 'Kontakt' },
 ]
 
-const serviceLinks = [
+const buildLinks = [
   { to: '/webdesign', label: 'Webdesign & Webentwicklung' },
   { to: '/homepage-erstellen-lassen', label: 'Homepage erstellen lassen' },
-  { to: '/ki-integration', label: 'KI-Integration & LLM' },
   { to: '/full-stack-entwicklung', label: 'Full-Stack-Entwicklung' },
   { to: '/backend-entwicklung', label: 'Backend & Datenarchitektur' },
   { to: '/api-integration', label: 'API-Integration' },
+  { to: '/ki-integration', label: 'KI-Integration & LLM' },
   { to: '/devops-infrastruktur', label: 'DevOps & Infrastruktur' },
+  { to: '/mvp-entwicklung', label: 'MVP-Entwicklung' },
+]
+
+const careLinks = [
+  { to: '/website-wartung', label: 'Website-Wartung & Betreuung' },
+  { to: '/code-audit', label: 'Code-Audit & Review' },
+  { to: '/software-modernisierung', label: 'Software-Modernisierung' },
+  { to: '/barrierefreie-website', label: 'Barrierefreie Website' },
   { to: '/it-beratung', label: 'IT-Beratung' },
+  { to: '/cto-auf-zeit', label: 'CTO auf Zeit' },
+  { to: '/ki-beratung', label: 'KI-Beratung, Coaching & Seminare' },
 ]
 
 export default function Footer({ scrollTo }: FooterProps) {
@@ -60,9 +70,18 @@ export default function Footer({ scrollTo }: FooterProps) {
             ))}
           </nav>
 
-          <nav className="site-footer__group" aria-labelledby="footer-services">
-            <h2 id="footer-services">Leistungen</h2>
-            {serviceLinks.map(link => (
+          <nav className="site-footer__group" aria-labelledby="footer-build">
+            <h2 id="footer-build">Entwicklung</h2>
+            {buildLinks.map(link => (
+              <Link key={link.to} to={link.to}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+          <nav className="site-footer__group" aria-labelledby="footer-care">
+            <h2 id="footer-care">Betreuung &amp; Beratung</h2>
+            {careLinks.map(link => (
               <Link key={link.to} to={link.to}>
                 {link.label}
               </Link>

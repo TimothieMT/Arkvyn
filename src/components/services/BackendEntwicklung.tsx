@@ -8,26 +8,28 @@ export default function BackendEntwicklung() {
       canonical="https://arkvyn.de/backend-entwicklung"
       eyebrow="Backend & Datenarchitektur"
       h1={<>Backend-Entwicklung, die <span className="text-soft">skaliert</span>: von der API bis zur Datenbank</>}
-      intro="Die beste Benutzeroberfläche ist nutzlos, wenn das Backend dahinter schwächelt. Ich entwickle robuste Server-Systeme, saubere Datenbankstrukturen und zuverlässige APIs mit dem Fokus auf Wartbarkeit, Leistung und langfristige Erweiterbarkeit."
+      intro="Vom Backend sehen Ihre Nutzer nichts, aber sie merken sofort, wenn es langsam ist oder ausfällt. Ich entwickle Server-Anwendungen, Datenbankstrukturen und APIs. Wichtig ist mir dabei, dass das System schnell bleibt und sich auch in ein paar Jahren noch gut ändern lässt."
       serviceName="Backend-Entwicklung & Datenarchitektur"
       serviceDescription="Backend-Entwicklung mit Java, Go, Python und Node.js: REST-APIs, Datenbankdesign (PostgreSQL, MongoDB), ETL-Pipelines und skalierbare Architekturen für Unternehmen deutschlandweit."
-      priceText="Backend-Projekte kalkuliere ich nach Aufwand ab 90 €/Std. Für klar abgegrenzte Backend-Komponenten (z. B. eine API oder ein Datenbankmodell) erstelle ich gerne ein Festpreisangebot."
+      priceText="Backend-Projekte rechne ich nach Aufwand ab, ab 90 €/Std. Für einzelne, gut abgrenzbare Teile wie eine API oder ein Datenbankmodell mache ich Ihnen gern ein Festpreisangebot."
       relatedLinks={[
         { to: '/full-stack-entwicklung', label: 'Full-Stack-Entwicklung' },
         { to: '/api-integration', label: 'API-Integration' },
+        { to: '/software-modernisierung', label: 'Software-Modernisierung' },
+        { to: '/code-audit', label: 'Code-Audit & Review' },
       ]}
       sections={[
         {
-          h2: 'Warum Backend-Qualität über den Projekterfolg entscheidet',
+          h2: 'Warum sich ein gutes Backend auszahlt',
           paragraphs: [
-            'Ein schlecht entworfenes Backend ist wie ein schlechtes Fundament: Anfangs fällt es kaum auf, aber mit jeder Erweiterung wird es teurer. Fehler in der Datenmodellierung, fehlende Indizes, unnötige Datenbankabfragen oder monolithische Strukturen, die jede Änderung zur Großbaustelle machen: Das sind Probleme, die ich aus echten Projekten kenne und gezielt vermeide.',
-            'Ich entwerfe Backend-Systeme mit Blick auf den Betrieb: Wie sieht das System aus, wenn der Traffic sich verdreifacht? Was passiert, wenn ein Dienst ausfällt? Wie schnell kann ein neues Teammitglied einsteigen? Diese Fragen beantwortet gute Architektur, bevor sie zum Problem werden.',
+            'Ein schlecht entworfenes Backend fällt anfangs kaum auf. Teuer wird es mit jeder Erweiterung. Typisch sind Fehler im Datenmodell, fehlende Indizes, unnötige Datenbankabfragen oder ein Monolith, in dem jede Änderung zur Großbaustelle wird. Ich kenne diese Probleme aus eigenen Projekten und plane so, dass sie gar nicht erst entstehen.',
+            'Beim Entwurf denke ich an den späteren Betrieb. Was passiert, wenn sich der Traffic verdreifacht oder ein Dienst ausfällt? Wie schnell findet sich ein neuer Entwickler im Code zurecht? Diese Fragen kläre ich lieber am Anfang als im Ernstfall.',
           ],
         },
         {
           h2: 'Leistungen im Backend-Bereich',
           paragraphs: [
-            'Je nach Projektphase und Anforderung unterstütze ich in folgenden Bereichen:',
+            'Das übernehme ich im Backend:',
           ],
           bullets: [
             'REST-API-Design und -Entwicklung mit OpenAPI-Spezifikation',
@@ -41,14 +43,14 @@ export default function BackendEntwicklung() {
         {
           h2: 'Technologien und Sprachauswahl',
           paragraphs: [
-            'Die Wahl der Backend-Sprache hängt vom Anwendungsfall ab. Für APIs und schnelle Iterationen bevorzuge ich Node.js (TypeScript) oder Go. Beide liefern hohe Performance bei überschaubarer Komplexität. Für bestehende Java-Systeme oder enterprise-nahe Anforderungen arbeite ich mit Spring Boot.',
-            'Bei Datenbanken setze ich primär auf PostgreSQL: zuverlässig, leistungsstark und gut geeignet für relationale wie semi-relationale Daten. MongoDB kommt dort zum Einsatz, wo flexible Schemas echten Vorteil bringen. Redis ergänze ich für Caching und Session-Verwaltung.',
+            'Welche Sprache passt, hängt vom Anwendungsfall ab. Für APIs und Projekte, die sich schnell ändern, nehme ich am liebsten Node.js mit TypeScript oder Go. Beide sind schnell und bleiben überschaubar. In bestehenden Java-Systemen und bei größeren Unternehmensanwendungen arbeite ich mit Spring Boot.',
+            'Als Datenbank nutze ich meistens PostgreSQL, weil es zuverlässig läuft und mit relationalen wie mit halbstrukturierten Daten gut zurechtkommt. MongoDB nehme ich, wenn ein flexibles Schema dem Projekt tatsächlich hilft. Für Caching und Sessions kommt Redis dazu.',
           ],
         },
         {
-          h2: 'Referenz: Backend-Erfahrung aus Produktionssystemen',
+          h2: 'Backend-Erfahrung aus produktiven Systemen',
           paragraphs: [
-            'Ich habe Backend-Systeme in verschiedenen Kontexten entwickelt: als Teil einer großen Agentur mit über 750 Kunden, bei einem cloudbasierten Logistiksystem mit komplexem Datenbankschema und als Senior Developer in der Entwicklung eines LLM-basierten KI-Produkts, von der Architektur bis zur Qualitätssicherung unter realen Lastbedingungen.',
+            'Backends habe ich in drei sehr unterschiedlichen Umgebungen entwickelt: in einer großen Agentur mit über 750 Kunden, an einem cloudbasierten Logistiksystem mit umfangreichem Datenbankschema und als Senior Developer an einem KI-Produkt auf Basis von Sprachmodellen. Beim KI-Produkt bin ich von der Architektur bis zur Qualitätssicherung unter realer Last zuständig. Das Backend ist dort ein modularer Monolith mit PostgreSQL, Redis und einer Vektordatenbank.',
           ],
         },
       ]}
